@@ -89,6 +89,54 @@ body.logged-in main>section:not(#dashboard),body.logged-in .proof-strip{display:
 .dash-logout{border:1px solid #cbd5e1;background:#fff;color:#344256;border-radius:9px;padding:10px 14px;font-weight:700}
 @media(max-width:650px){#dashboard{padding:30px 5% 50px}.dash-top{align-items:flex-start;flex-direction:column}.dash-grid{grid-template-columns:1fr}.profile-panel{grid-template-columns:1fr}.dash-hero{padding:24px}.dash-email{max-width:100%}}
 
+
+/* Premium member app experience */
+body.logged-in{background:#f5f7fb;color:#17263b}
+body.logged-in header{display:none}
+body.logged-in footer:not(.app-footer){display:none}
+body.logged-in #dashboard{display:block;max-width:none;padding:0;margin:0}
+body.logged-in main>section:not(#dashboard),body.logged-in .proof-strip{display:none}
+.app-shell{min-height:100vh;display:grid;grid-template-columns:248px minmax(0,1fr);background:#f5f7fb}
+.app-sidebar{background:#101c2d;color:#dce7f5;padding:27px 18px;display:flex;flex-direction:column;min-height:100vh;position:sticky;top:0;height:100vh}
+.app-brand{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:800;letter-spacing:.8px;color:#fff;padding:0 5px 34px}
+.app-brand b{color:#69d7c4}.app-brand small{display:block;font-size:8px;letter-spacing:1.2px;color:#8293a9;margin-top:3px;font-weight:600}
+.brand-mark{width:37px;height:37px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#21b9a4,#168b9a);font-size:22px;color:white}
+.side-label{font-size:9px;letter-spacing:1.7px;color:#73849a;font-weight:800;padding:0 10px 12px}
+.side-link{display:flex;align-items:center;gap:12px;padding:12px 11px;margin:3px 0;color:#aebdd0;text-decoration:none;border-radius:10px;font-size:12px;font-weight:600}
+.side-link>span{font-size:17px;width:20px;text-align:center}.side-link.active{background:#20384b;color:#fff;box-shadow:inset 3px 0 #50cbb7}
+.side-link em{font-style:normal;font-size:7px;letter-spacing:.5px;color:#80cfc3;margin-left:auto}
+.side-label-lower{margin-top:28px}
+.sidebar-bottom{margin-top:auto}.sidebar-note{font-size:11px;line-height:1.7;color:#8293a9;border-top:1px solid #26364a;padding:18px 8px}
+.mini-user{display:flex;align-items:center;gap:10px;padding:12px 7px 0}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#d9f4ef;color:#087f78;font-weight:800}
+.mini-user-info b,.mini-user-info small{display:block}.mini-user-info b{font-size:11px;color:#fff}.mini-user-info small{font-size:9px;color:#8293a9;margin-top:2px}
+.app-main{min-width:0}.app-topbar{height:66px;background:#fff;border-bottom:1px solid #e8edf3;display:flex;align-items:center;justify-content:space-between;padding:0 4.5%;font-size:9px;letter-spacing:1.2px;color:#75849a;font-weight:800}
+.online-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#27b69f;margin-right:8px}.topbar-right{display:flex;align-items:center;gap:18px}.topbar-date{font-size:8px}
+.dash-logout{border:1px solid #dce4ed;background:#fff;color:#35465b;border-radius:8px;padding:9px 13px;font-size:11px;font-weight:700}
+.app-content{max-width:1420px;margin:auto;padding:34px 4.5% 22px}
+.welcome-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:23px}.dash-kicker{font-size:9px;letter-spacing:1.7px;color:#149a8b;font-weight:900}
+.dash-title{font-size:clamp(27px,3.2vw,39px);line-height:1.2;margin:8px 0;color:#15263a}.dash-title span{color:#149a8b;text-transform:capitalize}.dash-sub{font-size:13px;color:#738197}
+.welcome-symbol{width:46px;height:46px;border-radius:14px;background:#e2f5f1;color:#149a8b;display:grid;place-items:center;font-size:23px}
+.feature-banner{position:relative;overflow:hidden;min-height:230px;border-radius:18px;background:linear-gradient(112deg,#122b3d,#174c59 65%,#167f79);padding:29px 34px;color:#fff;display:flex;align-items:center;justify-content:space-between;box-shadow:0 15px 36px rgba(21,62,78,.12)}
+.feature-banner:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff16;border-radius:50%;right:8%;top:-50px;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff06}
+.banner-copy{position:relative;z-index:2}.dash-pill{display:inline-block;border:1px solid #ffffff45;background:#ffffff12;border-radius:30px;padding:6px 10px;font-size:8px;letter-spacing:1.3px;color:#c9f4ec}
+.banner-copy h2{font-size:clamp(22px,3vw,34px);line-height:1.22;margin:15px 0 10px}.banner-copy h2 i{font-style:normal;color:#71dfcb}.banner-copy p{font-size:12px;color:#c7dce1;max-width:490px}.banner-caption{display:block;margin-top:18px;font-size:8px;letter-spacing:1.4px;color:#8fe2d4;font-weight:800}
+.banner-art{position:relative;z-index:2;margin:0 5% 0 20px}.banner-orbit{width:150px;height:150px;border:1px solid #a5e9df70;border-radius:50%;display:grid;place-items:center;position:relative;background:#ffffff0b;box-shadow:0 0 0 20px #ffffff08}
+.banner-orbit>div{width:72px;height:72px;border-radius:23px;background:linear-gradient(145deg,#35c8b1,#178d8b);display:grid;place-items:center;font-size:34px;transform:rotate(-9deg);box-shadow:0 13px 27px #061e3150}
+.orbit-word{position:absolute;font-size:8px;letter-spacing:1px;color:#d2fff6;font-weight:900}.word-a{top:4px;left:60px}.word-b{bottom:12px;left:-15px}.word-c{bottom:12px;right:-24px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;margin:31px 0 15px}.section-heading h2{font-size:21px;color:#1b2d42;margin:4px 0}.section-heading p{font-size:11px;color:#7a8799}.preview-label{font-size:8px;letter-spacing:1px;color:#8a98a9;border:1px solid #dce4ec;border-radius:30px;padding:7px 10px}
+.workspace-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.workspace-card{background:#fff;border:1px solid #e7edf3;border-radius:15px;padding:19px;min-height:195px;box-shadow:0 5px 18px #1b36500a}
+.workspace-card.card-highlight{border-color:#b9e8df;background:linear-gradient(150deg,#fff,#f1fbf8)}
+.workspace-icon{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;font-size:20px;margin-bottom:14px}.mint{background:#e0f6f0;color:#119987}.violet{background:#f0eaff;color:#8064d8}.blue{background:#e7f1ff;color:#4c83d6}
+.card-eyebrow{font-size:8px;letter-spacing:1.5px;color:#8794a5;font-weight:900}.workspace-card h3{font-size:15px;color:#21344a;margin:5px 0 7px}.workspace-card p{font-size:11px;line-height:1.65;color:#748196;min-height:38px}.card-status{display:inline-block;margin-top:12px;color:#168f82;font-size:9px;font-weight:800}
+.lower-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-top:15px}.journey-panel,.account-panel{background:#fff;border:1px solid #e7edf3;border-radius:15px;padding:20px}.journey-panel h3,.account-panel h3{font-size:17px;color:#203249;margin:5px 0}.journey-panel>p{font-size:11px;color:#77859a}
+.journey-track{display:flex;align-items:center;max-width:420px;margin:22px 0 13px}.journey-step{display:flex;flex-direction:column;align-items:center;gap:5px;color:#a0adbb;min-width:55px}.journey-step b{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#edf1f5;font-size:10px}.journey-step.current b{background:#dff5ef;color:#0c9485;border:1px solid #a8e3d6}.journey-step small{font-size:9px}.track-line{height:1px;background:#dce4ec;flex:1;margin:0 5px 17px}
+.coming-note{background:#f5f8fa;border-radius:9px;padding:10px;font-size:10px;color:#738197}
+.account-icon{width:34px;height:34px;border-radius:11px;background:#edf5ff;color:#5284c8;display:grid;place-items:center;font-size:18px;margin-bottom:12px}.account-panel>p{font-size:10px;color:#7b889a;overflow-wrap:anywhere}.account-rule{height:1px;background:#edf1f5;margin:14px 0}.account-panel .account-safe{line-height:1.6}
+.app-footer{text-align:left;border:0;padding:25px 0 5px;font-size:8px;letter-spacing:1.3px;color:#9aa6b4}.app-footer span{padding:0 6px;color:#21a895}
+@media(max-width:900px){.app-shell{grid-template-columns:205px minmax(0,1fr)}.app-sidebar{padding:22px 13px}.banner-art{margin-right:0}.banner-orbit{width:120px;height:120px}.banner-orbit>div{width:60px;height:60px}.workspace-grid{gap:9px}.workspace-card{padding:15px}}
+@media(max-width:680px){.app-shell{display:block}.app-sidebar{position:relative;height:auto;min-height:0;padding:13px 15px;display:block}.app-brand{padding:0;font-size:13px}.app-brand small{font-size:7px}.side-label,.side-link,.sidebar-bottom{display:none}.app-topbar{height:52px;padding:0 16px}.topbar-date{display:none}.topbar-right{gap:8px}.app-content{padding:23px 15px}.welcome-row{margin-bottom:17px}.welcome-symbol{width:38px;height:38px}.feature-banner{padding:22px 19px;min-height:205px}.banner-art{margin-left:8px}.banner-orbit{width:86px;height:86px;box-shadow:0 0 0 12px #ffffff08}.banner-orbit>div{width:48px;height:48px;font-size:25px;border-radius:16px}.orbit-word{font-size:6px}.word-a{left:34px}.word-b{left:-12px;bottom:5px}.word-c{right:-16px;bottom:5px}.banner-copy p{font-size:10px}.banner-caption{font-size:6px;letter-spacing:.8px}.workspace-grid{grid-template-columns:1fr}.workspace-card{min-height:0}.workspace-card p{min-height:0}.lower-grid{grid-template-columns:1fr}.section-heading{align-items:start;gap:10px}.preview-label{white-space:nowrap;margin-top:5px}}
+
 </style>
 </head>
 <body>
@@ -107,19 +155,36 @@ body.logged-in main>section:not(#dashboard),body.logged-in .proof-strip{display:
 <main>
 
 <section id="dashboard">
-  <div class="dash-top">
-    <div><div class="dash-kicker">YOUR HUMANITY OS SPACE</div><h1 class="dash-title">Welcome, <span id="dash-user">Member</span> 👋</h1><p class="dash-sub">Your next opportunity starts with one small step.</p></div>
-    <div><div class="dash-email" id="dash-email">Signed in</div><button class="dash-logout" id="dash-logout" type="button" style="margin-top:10px">Sign Out</button></div>
+  <div class="app-shell">
+    <aside class="app-sidebar">
+      <div class="app-brand"><span class="brand-mark">H</span><span>HUMANITY <b>OS</b><small>HUMAN OPPORTUNITY NETWORK</small></span></div>
+      <div class="side-label">WORKSPACE</div>
+      <a class="side-link active" href="#dashboard"><span>⌂</span> Overview</a>
+      <a class="side-link" href="#work"><span>⌕</span> Explore work <em>SOON</em></a>
+      <a class="side-link" href="#creator"><span>✳</span> AI Job Creator <em>SOON</em></a>
+      <a class="side-link" href="#skills"><span>◇</span> Skills & learning <em>SOON</em></a>
+      <div class="side-label side-label-lower">YOUR ACCOUNT</div>
+      <a class="side-link" href="#about"><span>◎</span> My profile <em>SOON</em></a>
+      <a class="side-link" href="#about"><span>↗</span> Activity <em>SOON</em></a>
+      <div class="sidebar-bottom"><div class="sidebar-note">A future where technology creates more possibilities for people.</div><div class="mini-user"><div class="avatar" id="dash-avatar">M</div><div class="mini-user-info"><b id="dash-side-user">Member</b><small>Community member</small></div></div></div>
+    </aside>
+    <div class="app-main">
+      <div class="app-topbar"><div><span class="online-dot"></span> YOUR PERSONAL WORKSPACE</div><div class="topbar-right"><span class="topbar-date">HUMAN POTENTIAL · AI POWERED</span><button class="dash-logout" id="dash-logout" type="button">Sign out ↗</button></div></div>
+      <div class="app-content">
+        <div class="welcome-row"><div><div class="dash-kicker">MONDAY MINDSET · EVERY STEP COUNTS</div><h1 class="dash-title">Welcome back, <span id="dash-user">Member</span>.</h1><p class="dash-sub">Your skills are your strength. Let's turn them into opportunity.</p></div><div class="welcome-symbol">✦</div></div>
+        <div class="feature-banner"><div class="banner-copy"><span class="dash-pill">THE HUMANITY OS PROMISE</span><h2>Technology moves forward.<br><i>People move forward with it.</i></h2><p>Build your skills, prepare for meaningful work and be part of a more human future.</p><span class="banner-caption">REAL NEEDS&nbsp;&nbsp; / &nbsp;&nbsp;HUMAN SKILLS&nbsp;&nbsp; / &nbsp;&nbsp;FAIR TERMS</span></div><div class="banner-art"><div class="banner-orbit"><div>🤝</div><span class="orbit-word word-a">AI</span><span class="orbit-word word-b">HUMAN</span><span class="orbit-word word-c">GROWTH</span></div></div></div>
+        <div class="section-heading"><div><div class="dash-kicker">YOUR NEXT MOVE</div><h2>Explore your workspace</h2><p>Choose a direction to get started.</p></div><span class="preview-label">PLATFORM PREVIEW</span></div>
+        <div class="workspace-grid">
+          <article class="workspace-card card-highlight"><div class="workspace-icon mint">⌕</div><div class="card-eyebrow">FOR PEOPLE</div><h3>Discover meaningful work</h3><p>Find opportunities designed around real needs and human skills.</p><span class="card-status">Opportunity marketplace · Coming soon</span></article>
+          <article class="workspace-card"><div class="workspace-icon violet">✳</div><div class="card-eyebrow">FOR BUSINESSES</div><h3>Create work with AI</h3><p>Shape genuine business needs into clear, human-led tasks.</p><span class="card-status">AI Job Creator · Coming soon</span></article>
+          <article class="workspace-card"><div class="workspace-icon blue">◇</div><div class="card-eyebrow">FOR YOUR GROWTH</div><h3>Build your skill pathway</h3><p>Discover strengths and prepare for the work of tomorrow.</p><span class="card-status">Skills & Academy · Coming soon</span></article>
+        </div>
+        <div class="lower-grid"><div class="journey-panel"><div class="dash-kicker">YOUR JOURNEY</div><h3>Start with who you are.</h3><p>Your profile will help the platform understand your skills, interests and goals.</p><div class="journey-track"><span class="journey-step current"><b>01</b><small>Profile</small></span><span class="track-line"></span><span class="journey-step"><b>02</b><small>Skills</small></span><span class="track-line"></span><span class="journey-step"><b>03</b><small>Opportunities</small></span></div><div class="coming-note">Personal profile setup is the next feature planned for this workspace.</div></div>
+        <div class="account-panel"><div class="account-icon">◎</div><div class="dash-kicker">ACCOUNT</div><h3 id="dash-account-name">Your account</h3><p id="dash-email">Signed in</p><div class="account-rule"></div><p class="account-safe">Your account is signed in securely. Never share your password or sign-in details.</p></div></div>
+        <footer class="app-footer">HUMANITY OS <span>·</span> LET HUMAN OPPORTUNITIES GROW TOO. ❤️</footer>
+      </div>
+    </div>
   </div>
-  <div class="dash-hero"><span class="dash-pill">HUMAN POTENTIAL · AI POWERED</span><h2>Build your skills. Find meaningful work. Move forward.</h2><p>Start by setting up your profile. Then explore opportunities that match what you can do and what you want to learn.</p></div>
-  <div class="profile-panel"><div><div class="dash-kicker">YOUR FIRST STEP</div><h3 style="margin-top:5px">Complete your profile</h3><p class="profile-note">Add your skills and interests so your future work matches can be more relevant.</p><div class="profile-bar"><span></span></div><p class="profile-note">Profile setup is the next feature we will build.</p></div><a class="btn primary" href="#skills" id="profile-next">Explore Skills</a></div>
-  <div class="dash-grid">
-    <article class="dash-card"><div class="dash-icon">🔎</div><h3>Find Work</h3><p>Explore the work marketplace and learn how opportunities will be listed.</p><a class="dash-link" href="#work">Explore work →</a></article>
-    <article class="dash-card"><div class="dash-icon">🏢</div><h3>Create a Job</h3><p>For businesses: turn a genuine business need into a clear task brief.</p><a class="dash-link" href="#creator">Explore Job Creator →</a></article>
-    <article class="dash-card"><div class="dash-icon">🧠</div><h3>My Skills</h3><p>Discover skills to develop and prepare for future opportunities.</p><a class="dash-link" href="#skills">Explore skills →</a></article>
-    <article class="dash-card"><div class="dash-icon">📈</div><h3>My Activity</h3><p>Your applications and work progress will appear here when those features are available.</p><a class="dash-link" href="#about">About the platform →</a></article>
-  </div>
-  <div class="activity-panel"><div class="dash-kicker">YOUR JOURNEY</div><h3 style="margin-top:5px">A clear path forward</h3><div class="activity-empty">No applications or completed tasks yet. The work and application features are still being built. We will add verified opportunities before enabling applications.</div></div>
 </section>
 <section class="hero" id="home">
 <div class="hero-copy">
@@ -221,7 +286,7 @@ const db=window.supabase.createClient(URL,KEY);
 const values=()=>({email:email.value.trim(),password:pass.value});
 const valid=()=>{const v=values();if(!v.email||!v.password){say("Enter both email and password.");return null;}if(v.password.length<6){say("Password must contain at least 6 characters.");return null;}return v;};
 const dashboard=document.getElementById("dashboard");
-const showDashboard=user=>{document.body.classList.add("logged-in");const mail=user?.email||"Member";document.getElementById("dash-user").textContent=mail.split("@")[0].replace(/[._-]/g," ");document.getElementById("dash-email").textContent=mail;window.scrollTo({top:0,behavior:"smooth"});};
+const showDashboard=user=>{document.body.classList.add("logged-in");const mail=user?.email||"Member";document.getElementById("dash-user").textContent=mail.split("@")[0].replace(/[._-]/g," ");document.getElementById("dash-email").textContent=mail;document.getElementById("dash-side-user").textContent=mail.split("@")[0];document.getElementById("dash-account-name").textContent=mail.split("@")[0].replace(/[._-]/g," ");document.getElementById("dash-avatar").textContent=(mail[0]||"M").toUpperCase();window.scrollTo({top:0,behavior:"smooth"});};
 const showLanding=()=>{document.body.classList.remove("logged-in");};
 document.getElementById("signup-btn").onclick=async()=>{const v=valid();if(!v)return;say("Creating account...");const {data,error}=await db.auth.signUp(v);if(error)say(error.message);else if(data.session){say("Account created. Welcome!");showDashboard(data.user);}else say("Account created. Check your email to confirm, then sign in.");};
 document.getElementById("login-btn").onclick=async()=>{const v=valid();if(!v)return;say("Signing in...");const {data,error}=await db.auth.signInWithPassword(v);if(error)say(error.message);else{say("You are signed in successfully. Welcome!");showDashboard(data.user);}};
