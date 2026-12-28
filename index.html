@@ -137,6 +137,26 @@ body.logged-in main>section:not(#dashboard),body.logged-in .proof-strip{display:
 @media(max-width:900px){.app-shell{grid-template-columns:205px minmax(0,1fr)}.app-sidebar{padding:22px 13px}.banner-art{margin-right:0}.banner-orbit{width:120px;height:120px}.banner-orbit>div{width:60px;height:60px}.workspace-grid{gap:9px}.workspace-card{padding:15px}}
 @media(max-width:680px){.app-shell{display:block}.app-sidebar{position:relative;height:auto;min-height:0;padding:13px 15px;display:block}.app-brand{padding:0;font-size:13px}.app-brand small{font-size:7px}.side-label,.side-link,.sidebar-bottom{display:none}.app-topbar{height:52px;padding:0 16px}.topbar-date{display:none}.topbar-right{gap:8px}.app-content{padding:23px 15px}.welcome-row{margin-bottom:17px}.welcome-symbol{width:38px;height:38px}.feature-banner{padding:22px 19px;min-height:205px}.banner-art{margin-left:8px}.banner-orbit{width:86px;height:86px;box-shadow:0 0 0 12px #ffffff08}.banner-orbit>div{width:48px;height:48px;font-size:25px;border-radius:16px}.orbit-word{font-size:6px}.word-a{left:34px}.word-b{left:-12px;bottom:5px}.word-c{right:-16px;bottom:5px}.banner-copy p{font-size:10px}.banner-caption{font-size:6px;letter-spacing:.8px}.workspace-grid{grid-template-columns:1fr}.workspace-card{min-height:0}.workspace-card p{min-height:0}.lower-grid{grid-template-columns:1fr}.section-heading{align-items:start;gap:10px}.preview-label{white-space:nowrap;margin-top:5px}}
 
+
+/* HUMANITY OS reference dashboard */
+body.logged-in{background:#050b20;color:#f5f7ff}
+.neo-shell{min-height:100vh;display:grid;grid-template-columns:220px minmax(0,1fr);background:#050b20;color:#f3f5ff;font-family:Arial,sans-serif}
+.neo-sidebar{background:#070d25;border-right:1px solid #26335d;padding:22px 13px;display:flex;flex-direction:column;min-height:100vh}
+.neo-brand{text-align:center;padding:0 0 27px;border-bottom:1px solid #182447}.neo-logo{font-size:58px;line-height:1;color:#ff4caa;text-shadow:0 0 20px #fa399b;margin-bottom:4px}.neo-brand strong{display:block;font-size:19px}.neo-brand small{display:block;color:#c4c9e4;font-size:12px;margin-top:3px}
+.neo-nav{display:grid;gap:8px;margin-top:23px}.neo-nav a{color:#d3dcff;text-decoration:none;padding:12px 12px;border-radius:12px;font-size:14px;display:flex;align-items:center;gap:14px}.neo-nav a span{font-size:22px;width:22px}.neo-nav a.selected{background:linear-gradient(100deg,#a62eff,#3438d9);box-shadow:0 0 20px #743aff65;color:#fff}
+.neo-side-promo{margin-top:auto;border:1px solid #34427b;border-radius:15px;background:linear-gradient(145deg,#151d50,#101a3d);padding:15px 9px;text-align:center;display:grid;gap:5px}.neo-side-promo div{font-size:25px}.neo-side-promo b{font-size:13px}.neo-side-promo span{font-size:11px;color:#c6ccec}.neo-side-promo a{margin:7px auto 0;border-radius:25px;padding:8px 14px;background:linear-gradient(90deg,#ed42c0,#4a54ff);color:#fff;text-decoration:none;font-size:11px;font-weight:bold}
+.neo-community{margin-top:13px;border:1px solid #293b70;border-radius:14px;padding:12px;font-size:10px}.neo-community span{display:block;color:#aebadd;margin-top:5px}.neo-map{margin-top:9px;color:#5269a5;background:radial-gradient(ellipse,#1a3268,#0a1432);padding:13px;border-radius:8px}
+.neo-main{min-width:0}.neo-topbar{height:76px;border-bottom:1px solid #1b2a52;display:flex;align-items:center;justify-content:space-between;padding:0 30px}.neo-search{height:44px;width:min(460px,60%);border:1px solid #344779;background:#111c42;border-radius:30px;padding:8px 18px;color:#dbe6ff;font-size:25px}.neo-search span{font-size:14px;margin-left:12px;vertical-align:4px}.neo-top-actions{display:flex;align-items:center;gap:15px}.neo-bell{font-size:23px;position:relative}.neo-bell i{position:absolute;right:-2px;top:0;width:9px;height:9px;background:#ff466c;border-radius:50%}.neo-profile{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#e2eaff,#8999d8);color:#fff;font-size:24px}.neo-chevron{font-size:20px}.neo-top-actions .dash-logout{background:#111c42;border-color:#344779;color:#e9efff}
+.neo-content{padding:7px 27px 0;max-width:1700px;margin:auto}.neo-top-grid{display:grid;grid-template-columns:minmax(0,3.25fr) minmax(220px,.85fr);gap:20px}.neo-hero{min-height:267px;border:1px solid #1d73d5;border-radius:22px;overflow:hidden;position:relative;display:flex;align-items:center;padding:28px 35px;background:radial-gradient(ellipse at 75% 85%,#1266c7 0,transparent 43%),radial-gradient(ellipse at 84% 20%,#073e9e 0,transparent 50%),linear-gradient(105deg,#080d2b,#071c50 60%,#06143b)}.neo-hero:after{content:"";position:absolute;width:440px;height:150px;border:3px solid #16baff;border-radius:50%;right:-20px;bottom:-105px;box-shadow:0 0 30px #008dff,0 0 0 18px #5a33ff33;transform:rotate(-8deg)}.neo-hero-copy{position:relative;z-index:2}.neo-hero h1{font-size:clamp(34px,4vw,54px);line-height:1.02;margin:0 0 10px;color:#fff}.neo-hero h1 b{font-size:1.08em;background:linear-gradient(90deg,#ff72c5,#8bceff);background-clip:text;color:transparent}.neo-hero h2{font-size:22px;line-height:1.25;margin:0 0 18px}.neo-hero p{font-size:14px;font-weight:bold;color:#f0eaff;border-left:5px solid #e13dff;padding-left:13px}.neo-hero-art{position:absolute;inset:0 0 0 48%;overflow:hidden;background:radial-gradient(circle at 70% 45%,#3a8eff55,transparent 35%)}.neo-planet{position:absolute;right:8%;bottom:-74px;font-size:180px;filter:drop-shadow(0 0 25px #168cff)}.neo-ai-hand{position:absolute;right:32%;top:25px;font-size:82px;transform:rotate(-20deg);filter:drop-shadow(0 0 18px #24aaff)}.neo-human-hand{position:absolute;right:-5px;top:55px;font-size:75px;transform:rotate(180deg);filter:drop-shadow(0 0 14px #ff9ed4)}.neo-glow{position:absolute;right:23%;top:43%;width:32px;height:32px;background:#fff;border-radius:50%;box-shadow:0 0 25px 15px #4abaff,0 0 70px 35px #a13dff}
+.neo-mission,.neo-stats{border:1px solid #39477d;border-radius:19px;background:linear-gradient(145deg,#141e49,#0d1739);padding:22px;box-shadow:inset 0 0 25px #253c7b33}.neo-mission h3,.neo-stats h3{font-size:19px;margin:4px 0 23px}.neo-mission p{font-size:17px;line-height:1.45}.neo-mission hr{border:0;border-top:1px solid #33416c;margin:20px 0}.neo-mission div{font-size:15px;color:#d7dfff}
+.neo-section-title{font-size:23px;font-weight:bold;margin:18px 0 12px}.neo-middle-grid{display:grid;grid-template-columns:minmax(0,3.25fr) minmax(220px,.85fr);gap:20px}.neo-action-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.neo-action{position:relative;min-height:183px;border-radius:17px;padding:17px;color:white;text-decoration:none;overflow:hidden;box-shadow:inset 0 0 0 1px #ffffff35}.neo-action>span{display:block;font-size:39px;margin-bottom:5px}.neo-action b{display:block;font-size:18px}.neo-action p{font-size:13px;line-height:1.45;margin-top:5px}.neo-action i{position:absolute;right:13px;bottom:12px;width:34px;height:34px;border-radius:50%;background:#fff;color:#253b8a;display:grid;place-items:center;font-size:25px;font-style:normal}.blue-action{background:linear-gradient(145deg,#087dff,#0645b5)}.purple-action{background:linear-gradient(145deg,#a31bdf,#4d1b9d)}.green-action{background:linear-gradient(145deg,#00c67b,#00765c)}.orange-action{background:linear-gradient(145deg,#ffb31d,#bd4c13)}
+.neo-stats{padding:17px}.neo-stats h3{font-size:17px;margin:0 0 17px}.neo-stats>div{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px;margin:13px 0;color:#cbd6fa}.neo-stats b{color:#fff;text-align:right;font-size:11px}
+.neo-bottom-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;margin-top:20px}.neo-opportunities{border:1px solid #293c70;border-radius:18px;background:#0d1737;padding:15px}.neo-op-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.neo-op-head h3{font-size:18px}.neo-op-head p{font-size:11px;color:#c1ccec}.neo-op-head>a{border:1px solid #4969aa;border-radius:22px;padding:8px 13px;color:#fff;text-decoration:none;font-size:12px}.neo-op-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.neo-op{height:105px;border:1px solid #4c5d91;border-radius:10px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;text-decoration:none;color:#fff;background:linear-gradient(145deg,#315b77,#101e42)}.neo-op>span{font-size:42px;filter:drop-shadow(0 3px 8px #0008)}.neo-op b{position:absolute;bottom:0;left:0;right:0;padding:8px 5px;background:#08122ddd;font-size:10px;white-space:nowrap}.business{background:linear-gradient(145deg,#3984bd,#142b58)}.learn{background:linear-gradient(145deg,#8b674c,#26396b)}.innovation{background:linear-gradient(145deg,#1e77c5,#12244e)}
+.neo-join{border:1px solid #713a91;border-radius:18px;overflow:hidden;position:relative;min-height:185px;padding:25px;background:linear-gradient(120deg,#28245c,#8b467f 58%,#e38b68)}.neo-join h2{font-size:27px;line-height:1.1;position:relative;z-index:1}.neo-join em{font-style:normal;color:#ffd54b}.neo-join a{display:inline-block;margin-top:13px;background:linear-gradient(90deg,#ff4cae,#4e70ff);border-radius:25px;padding:9px 17px;color:#fff;text-decoration:none;font-weight:bold;font-size:12px}.neo-sunset{position:absolute;right:10px;bottom:0;font-size:125px;color:#ffe5ad;text-shadow:0 0 25px #fff}
+.neo-footer{border-top:1px solid #1d2b52;margin:12px -27px 0;padding:16px 27px;font-size:10px;color:#e2e9ff}.neo-footer span{float:right}.neo-account{display:none}
+@media(max-width:1050px){.neo-shell{grid-template-columns:190px minmax(0,1fr)}.neo-content{padding:7px 16px}.neo-top-grid,.neo-middle-grid{grid-template-columns:minmax(0,1fr) 210px}.neo-action-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.neo-bottom-grid{grid-template-columns:1fr}.neo-opportunities{min-width:0}}
+@media(max-width:680px){.neo-shell{display:block}.neo-sidebar{min-height:0;padding:12px 14px;display:block}.neo-brand{display:flex;align-items:center;justify-content:center;gap:10px;padding:0;border:0}.neo-logo{font-size:34px;margin:0}.neo-brand strong{font-size:16px}.neo-brand small{font-size:10px}.neo-nav{display:flex;overflow-x:auto;gap:5px;margin:12px 0 0;padding-bottom:3px}.neo-nav a{white-space:nowrap;padding:8px 10px;font-size:11px;gap:6px}.neo-nav a span{font-size:15px;width:auto}.neo-side-promo,.neo-community{display:none}.neo-topbar{height:55px;padding:0 13px}.neo-search{height:36px;width:60%;padding:5px 12px;font-size:20px}.neo-search span{font-size:11px}.neo-top-actions{gap:8px}.neo-profile{width:30px;height:30px}.neo-top-actions .dash-logout{font-size:10px;padding:7px}.neo-content{padding:12px 12px 0}.neo-top-grid,.neo-middle-grid{grid-template-columns:1fr;gap:12px}.neo-hero{min-height:220px;padding:19px 17px}.neo-hero h1{font-size:32px}.neo-hero h2{font-size:16px}.neo-hero p{font-size:10px}.neo-hero-art{left:43%;opacity:.8}.neo-planet{font-size:115px;right:0;bottom:-42px}.neo-ai-hand{font-size:52px;right:27%;top:28px}.neo-human-hand{font-size:48px;top:65px}.neo-mission{padding:16px}.neo-mission h3{margin-bottom:10px}.neo-mission p{font-size:14px}.neo-mission hr{margin:12px 0}.neo-section-title{font-size:19px;margin:14px 0 10px}.neo-action-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.neo-action{min-height:150px;padding:13px}.neo-action>span{font-size:29px}.neo-action b{font-size:14px}.neo-action p{font-size:10px}.neo-stats{padding:15px}.neo-bottom-grid{margin-top:12px;gap:12px}.neo-op-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.neo-op{height:90px}.neo-join{min-height:165px}.neo-join h2{font-size:24px}.neo-footer{margin:12px -12px 0;padding:13px 12px;font-size:8px}.neo-footer span{display:block;float:none;margin-top:7px}}
+
 </style>
 </head>
 <body>
@@ -155,36 +175,57 @@ body.logged-in main>section:not(#dashboard),body.logged-in .proof-strip{display:
 <main>
 
 <section id="dashboard">
-  <div class="app-shell">
-    <aside class="app-sidebar">
-      <div class="app-brand"><span class="brand-mark">H</span><span>HUMANITY <b>OS</b><small>HUMAN OPPORTUNITY NETWORK</small></span></div>
-      <div class="side-label">WORKSPACE</div>
-      <a class="side-link active" href="#dashboard"><span>⌂</span> Overview</a>
-      <a class="side-link" href="#work"><span>⌕</span> Explore work <em>SOON</em></a>
-      <a class="side-link" href="#creator"><span>✳</span> AI Job Creator <em>SOON</em></a>
-      <a class="side-link" href="#skills"><span>◇</span> Skills & learning <em>SOON</em></a>
-      <div class="side-label side-label-lower">YOUR ACCOUNT</div>
-      <a class="side-link" href="#about"><span>◎</span> My profile <em>SOON</em></a>
-      <a class="side-link" href="#about"><span>↗</span> Activity <em>SOON</em></a>
-      <div class="sidebar-bottom"><div class="sidebar-note">A future where technology creates more possibilities for people.</div><div class="mini-user"><div class="avatar" id="dash-avatar">M</div><div class="mini-user-info"><b id="dash-side-user">Member</b><small>Community member</small></div></div></div>
-    </aside>
-    <div class="app-main">
-      <div class="app-topbar"><div><span class="online-dot"></span> YOUR PERSONAL WORKSPACE</div><div class="topbar-right"><span class="topbar-date">HUMAN POTENTIAL · AI POWERED</span><button class="dash-logout" id="dash-logout" type="button">Sign out ↗</button></div></div>
-      <div class="app-content">
-        <div class="welcome-row"><div><div class="dash-kicker">MONDAY MINDSET · EVERY STEP COUNTS</div><h1 class="dash-title">Welcome to HUMANITY OS</h1><p class="dash-sub">Your skills are your strength. Let's turn them into opportunity.</p></div><div class="welcome-symbol">✦</div></div>
-        <div class="feature-banner"><div class="banner-copy"><span class="dash-pill">THE HUMANITY OS PROMISE</span><h2>Technology moves forward.<br><i>People move forward with it.</i></h2><p>Build your skills, prepare for meaningful work and be part of a more human future.</p><span class="banner-caption">REAL NEEDS&nbsp;&nbsp; / &nbsp;&nbsp;HUMAN SKILLS&nbsp;&nbsp; / &nbsp;&nbsp;FAIR TERMS</span></div><div class="banner-art"><div class="banner-orbit"><div>🤝</div><span class="orbit-word word-a">AI</span><span class="orbit-word word-b">HUMAN</span><span class="orbit-word word-c">GROWTH</span></div></div></div>
-        <div class="section-heading"><div><div class="dash-kicker">YOUR NEXT MOVE</div><h2>Explore your workspace</h2><p>Choose a direction to get started.</p></div><span class="preview-label">PLATFORM PREVIEW</span></div>
-        <div class="workspace-grid">
-          <article class="workspace-card card-highlight"><div class="workspace-icon mint">⌕</div><div class="card-eyebrow">FOR PEOPLE</div><h3>Discover meaningful work</h3><p>Find opportunities designed around real needs and human skills.</p><span class="card-status">Opportunity marketplace · Coming soon</span></article>
-          <article class="workspace-card"><div class="workspace-icon violet">✳</div><div class="card-eyebrow">FOR BUSINESSES</div><h3>Create work with AI</h3><p>Shape genuine business needs into clear, human-led tasks.</p><span class="card-status">AI Job Creator · Coming soon</span></article>
-          <article class="workspace-card"><div class="workspace-icon blue">◇</div><div class="card-eyebrow">FOR YOUR GROWTH</div><h3>Build your skill pathway</h3><p>Discover strengths and prepare for the work of tomorrow.</p><span class="card-status">Skills & Academy · Coming soon</span></article>
-        </div>
-        <div class="lower-grid"><div class="journey-panel"><div class="dash-kicker">YOUR JOURNEY</div><h3>Start with who you are.</h3><p>Your profile will help the platform understand your skills, interests and goals.</p><div class="journey-track"><span class="journey-step current"><b>01</b><small>Profile</small></span><span class="track-line"></span><span class="journey-step"><b>02</b><small>Skills</small></span><span class="track-line"></span><span class="journey-step"><b>03</b><small>Opportunities</small></span></div><div class="coming-note">Personal profile setup is the next feature planned for this workspace.</div></div>
-        <div class="account-panel"><div class="account-icon">◎</div><div class="dash-kicker">ACCOUNT</div><h3 id="dash-account-name">Your account</h3><p id="dash-email">Signed in</p><div class="account-rule"></div><p class="account-safe">Your account is signed in securely. Never share your password or sign-in details.</p></div></div>
-        <footer class="app-footer">HUMANITY OS <span>·</span> LET HUMAN OPPORTUNITIES GROW TOO. ❤️</footer>
+<div class="neo-shell">
+<aside class="neo-sidebar">
+  <div class="neo-brand"><div class="neo-logo">♥</div><strong>HUMANITY OS</strong><small>Human + AI Future</small></div>
+  <nav class="neo-nav">
+    <a class="selected" href="#dashboard"><span>⌂</span>Home</a>
+    <a href="#creator"><span>▣</span>AI Job Creator</a>
+    <a href="#work"><span>⌕</span>Find Work</a>
+    <a href="#skills"><span>◆</span>Skills</a>
+    <a href="#activity-panel"><span>▥</span>My Activity</a>
+    <a href="#about"><span>●</span>About</a>
+    <a href="#join"><span>ⓘ</span>FAQ</a>
+  </nav>
+  <div class="neo-side-promo"><div>🚀</div><b>Grow Your Skills</b><span>Build a Better Future</span><a href="#skills">Explore Skills →</a></div>
+  <div class="neo-community"><b>◎ &nbsp; Global Community</b><span>Together for a better tomorrow.</span><div class="neo-map">✧　·　✦　　·</div></div>
+</aside>
+<div class="neo-main">
+  <div class="neo-topbar"><div class="neo-search">⌕ <span>Search jobs, skills...</span></div><div class="neo-top-actions"><span class="neo-bell">♟<i></i></span><span class="neo-profile">●</span><span class="neo-chevron">⌄</span><button class="dash-logout" id="dash-logout" type="button">Sign out</button></div></div>
+  <div class="neo-content">
+    <div class="neo-top-grid">
+      <div class="neo-hero">
+        <div class="neo-hero-copy"><h1>Welcome to<br><b>HUMANITY OS</b></h1><h2>AI Creates Possibilities.<br>Humans Create the Future.</h2><p>▏ Build Skills &nbsp;•&nbsp; Find Work &nbsp;•&nbsp; Grow Together</p></div>
+        <div class="neo-hero-art"><div class="neo-planet">🌍</div><div class="neo-ai-hand">🤖</div><div class="neo-human-hand">🫱</div><div class="neo-glow"></div></div>
       </div>
+      <aside class="neo-mission"><h3>🎯 &nbsp; Our Mission</h3><p>Technology should expand human opportunity, not leave people behind.</p><hr><div>💗 &nbsp; Together for<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a brighter future.</div></aside>
     </div>
+    <div class="neo-section-title">⚡ &nbsp; Your Next Step</div>
+    <div class="neo-middle-grid">
+      <div class="neo-action-cards">
+        <a class="neo-action blue-action" href="#work"><span>⌕</span><b>Find Work</b><p>Discover meaningful<br>work opportunities.</p><i>→</i></a>
+        <a class="neo-action purple-action" href="#creator"><span>▣</span><b>AI Job Creator</b><p>Turn business needs<br>into tasks with AI.</p><i>→</i></a>
+        <a class="neo-action green-action" href="#skills"><span>◆</span><b>My Skills</b><p>Learn, improve and<br>grow your skills.</p><i>→</i></a>
+        <a class="neo-action orange-action" href="#activity-panel"><span>🏆</span><b>My Activity</b><p>Track your progress<br>and earnings.</p><i>→</i></a>
+      </div>
+      <aside class="neo-stats"><h3>▥ &nbsp; Quick Stats</h3><div><span>▣ &nbsp; Available Jobs</span><b>Coming soon</b></div><div><span>♟ &nbsp; Active Users</span><b>Growing</b></div><div><span>◎ &nbsp; Global Reach</span><b>Worldwide vision</b></div><div><span>⭐ &nbsp; Our Impact</span><b>In progress</b></div></aside>
+    </div>
+    <div class="neo-bottom-grid">
+      <div class="neo-opportunities"><div class="neo-op-head"><div><h3>⭐ &nbsp; Explore Opportunities</h3><p>Connect with opportunities. Build your future.</p></div><a href="#work">View All →</a></div>
+        <div class="neo-op-cards">
+          <a href="#work" class="neo-op remote"><span>🪴</span><b>🟢 Remote Work</b></a>
+          <a href="#creator" class="neo-op business"><span>🏙️</span><b>🔵 Business Tasks</b></a>
+          <a href="#skills" class="neo-op learn"><span>🎓</span><b>🟣 Learn & Earn</b></a>
+          <a href="#creator" class="neo-op innovation"><span>🚀</span><b>🟠 Innovation Projects</b></a>
+        </div>
+      </div>
+      <div class="neo-join"><div><h2>Together,<br>we build a<br><em>brighter future.</em></h2><a href="#join">Join HUMANITY OS →</a></div><div class="neo-sunset">✦</div></div>
+    </div>
+    <footer class="neo-footer">HUMANITY OS © 2026 &nbsp; | &nbsp; Let AI Grow. Let Human Opportunities Grow Too. ❤️ <span>Privacy &nbsp; | &nbsp; Terms &nbsp; | &nbsp; Contact &nbsp;　 ▶　𝕏　 in　◎</span></footer>
+    <div class="neo-account"><span id="dash-email">Signed in</span></div>
   </div>
+</div>
+</div>
 </section>
 <section class="hero" id="home">
 <div class="hero-copy">
