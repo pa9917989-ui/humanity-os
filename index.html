@@ -59,6 +59,36 @@ section{padding:48px 6%}
 .auth-actions button{flex:1;min-width:130px}
 #auth-message{margin-top:16px;color:#087f78;overflow-wrap:anywhere;font-size:14px}
 
+
+/* Member dashboard */
+#dashboard{display:none;max-width:1180px;margin:0 auto;padding:42px 6% 70px}
+body.logged-in #dashboard{display:block}
+body.logged-in main>section:not(#dashboard),body.logged-in .proof-strip{display:none}
+.dash-top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:26px}
+.dash-kicker{font-size:12px;letter-spacing:1.5px;color:#0b9187;font-weight:800}
+.dash-title{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:8px 0}
+.dash-sub{color:#64748b}
+.dash-email{font-size:12px;color:#64748b;background:#fff;border:1px solid #e1e8f0;padding:9px 13px;border-radius:30px;overflow-wrap:anywhere}
+.dash-hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#102d3a,#145b62 58%,#0b9187);color:#fff;border-radius:24px;padding:30px;margin-bottom:20px;box-shadow:0 18px 45px rgba(12,67,77,.15)}
+.dash-hero:after{content:"✦";position:absolute;right:35px;top:-45px;font-size:190px;color:rgba(255,255,255,.08)}
+.dash-hero h2{font-size:clamp(24px,4vw,34px);max-width:650px;line-height:1.2;margin:8px 0 12px}
+.dash-hero p{max-width:610px;color:#d4eeeb;font-size:14px}
+.dash-pill{display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.2);border-radius:30px;padding:6px 11px;font-size:11px;letter-spacing:1px}
+.dash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dash-card{background:#fff;border:1px solid #e2eaf0;border-radius:18px;padding:22px;min-height:180px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 8px 24px rgba(25,55,75,.035)}
+.dash-card .dash-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#e5f6f3;font-size:23px;margin-bottom:15px}
+.dash-card h3{font-size:18px;margin-bottom:6px;color:#172f3c}
+.dash-card p{font-size:13px;color:#64748b;flex:1}
+.dash-link{display:inline-block;margin-top:15px;color:#087f78;font-size:13px;font-weight:800;text-decoration:none}
+.profile-panel{background:#fff;border:1px solid #e2eaf0;border-radius:18px;padding:22px;margin:18px 0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px}
+.profile-bar{height:8px;background:#edf2f5;border-radius:10px;overflow:hidden;margin-top:13px;max-width:520px}
+.profile-bar span{display:block;width:20%;height:100%;background:linear-gradient(90deg,#0b9187,#65c8b8);border-radius:10px}
+.profile-note{font-size:12px;color:#64748b;margin-top:7px}
+.activity-panel{margin-top:18px;background:#fff;border:1px solid #e2eaf0;border-radius:18px;padding:22px}
+.activity-empty{margin-top:12px;padding:17px;border-radius:12px;background:#f6f9fb;color:#64748b;font-size:13px}
+.dash-logout{border:1px solid #cbd5e1;background:#fff;color:#344256;border-radius:9px;padding:10px 14px;font-weight:700}
+@media(max-width:650px){#dashboard{padding:30px 5% 50px}.dash-top{align-items:flex-start;flex-direction:column}.dash-grid{grid-template-columns:1fr}.profile-panel{grid-template-columns:1fr}.dash-hero{padding:24px}.dash-email{max-width:100%}}
+
 </style>
 </head>
 <body>
@@ -75,6 +105,22 @@ section{padding:48px 6%}
 </header>
 
 <main>
+
+<section id="dashboard">
+  <div class="dash-top">
+    <div><div class="dash-kicker">YOUR HUMANITY OS SPACE</div><h1 class="dash-title">Welcome, <span id="dash-user">Member</span> 👋</h1><p class="dash-sub">Your next opportunity starts with one small step.</p></div>
+    <div><div class="dash-email" id="dash-email">Signed in</div><button class="dash-logout" id="dash-logout" type="button" style="margin-top:10px">Sign Out</button></div>
+  </div>
+  <div class="dash-hero"><span class="dash-pill">HUMAN POTENTIAL · AI POWERED</span><h2>Build your skills. Find meaningful work. Move forward.</h2><p>Start by setting up your profile. Then explore opportunities that match what you can do and what you want to learn.</p></div>
+  <div class="profile-panel"><div><div class="dash-kicker">YOUR FIRST STEP</div><h3 style="margin-top:5px">Complete your profile</h3><p class="profile-note">Add your skills and interests so your future work matches can be more relevant.</p><div class="profile-bar"><span></span></div><p class="profile-note">Profile setup is the next feature we will build.</p></div><a class="btn primary" href="#skills" id="profile-next">Explore Skills</a></div>
+  <div class="dash-grid">
+    <article class="dash-card"><div class="dash-icon">🔎</div><h3>Find Work</h3><p>Explore the work marketplace and learn how opportunities will be listed.</p><a class="dash-link" href="#work">Explore work →</a></article>
+    <article class="dash-card"><div class="dash-icon">🏢</div><h3>Create a Job</h3><p>For businesses: turn a genuine business need into a clear task brief.</p><a class="dash-link" href="#creator">Explore Job Creator →</a></article>
+    <article class="dash-card"><div class="dash-icon">🧠</div><h3>My Skills</h3><p>Discover skills to develop and prepare for future opportunities.</p><a class="dash-link" href="#skills">Explore skills →</a></article>
+    <article class="dash-card"><div class="dash-icon">📈</div><h3>My Activity</h3><p>Your applications and work progress will appear here when those features are available.</p><a class="dash-link" href="#about">About the platform →</a></article>
+  </div>
+  <div class="activity-panel"><div class="dash-kicker">YOUR JOURNEY</div><h3 style="margin-top:5px">A clear path forward</h3><div class="activity-empty">No applications or completed tasks yet. The work and application features are still being built. We will add verified opportunities before enabling applications.</div></div>
+</section>
 <section class="hero" id="home">
 <div class="hero-copy">
 <div class="tag">A NEW OPERATING SYSTEM FOR HUMAN POTENTIAL</div>
@@ -174,10 +220,16 @@ if(!window.supabase){say("Sign-in service could not load. Refresh and try again.
 const db=window.supabase.createClient(URL,KEY);
 const values=()=>({email:email.value.trim(),password:pass.value});
 const valid=()=>{const v=values();if(!v.email||!v.password){say("Enter both email and password.");return null;}if(v.password.length<6){say("Password must contain at least 6 characters.");return null;}return v;};
-document.getElementById("signup-btn").onclick=async()=>{const v=valid();if(!v)return;say("Creating account...");const {data,error}=await db.auth.signUp(v);if(error)say(error.message);else say(data.session?"Account created and signed in.":"Account created. Check your email to confirm, then sign in.");};
-document.getElementById("login-btn").onclick=async()=>{const v=valid();if(!v)return;say("Signing in...");const {error}=await db.auth.signInWithPassword(v);say(error?error.message:"You are signed in successfully. Welcome!");};
-document.getElementById("logout-btn").onclick=async()=>{say("Signing out...");const {error}=await db.auth.signOut();say(error?error.message:"You have signed out.");};
-db.auth.getSession().then(({data,error})=>{if(error)say(error.message);else if(data.session)say("You are already signed in.");});
+const dashboard=document.getElementById("dashboard");
+const showDashboard=user=>{document.body.classList.add("logged-in");const mail=user?.email||"Member";document.getElementById("dash-user").textContent=mail.split("@")[0].replace(/[._-]/g," ");document.getElementById("dash-email").textContent=mail;window.scrollTo({top:0,behavior:"smooth"});};
+const showLanding=()=>{document.body.classList.remove("logged-in");};
+document.getElementById("signup-btn").onclick=async()=>{const v=valid();if(!v)return;say("Creating account...");const {data,error}=await db.auth.signUp(v);if(error)say(error.message);else if(data.session){say("Account created. Welcome!");showDashboard(data.user);}else say("Account created. Check your email to confirm, then sign in.");};
+document.getElementById("login-btn").onclick=async()=>{const v=valid();if(!v)return;say("Signing in...");const {data,error}=await db.auth.signInWithPassword(v);if(error)say(error.message);else{say("You are signed in successfully. Welcome!");showDashboard(data.user);}};
+const logout=async()=>{say("Signing out...");const {error}=await db.auth.signOut();if(error)say(error.message);else{say("You have signed out.");showLanding();document.getElementById("join").scrollIntoView({behavior:"smooth"});}};
+document.getElementById("logout-btn").onclick=logout;
+document.getElementById("dash-logout").onclick=logout;
+db.auth.onAuthStateChange((event,session)=>{if(session?.user)showDashboard(session.user);else if(event==="SIGNED_OUT")showLanding();});
+db.auth.getSession().then(({data,error})=>{if(error)say(error.message);else if(data.session)showDashboard(data.session.user);});
 })();
 </script>
 
