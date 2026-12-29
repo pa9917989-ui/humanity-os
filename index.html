@@ -140,6 +140,25 @@ body.logged-in #dashboard{padding-bottom:83px}
 @media(prefers-reduced-motion:reduce){.os-globe,.os-hands{animation:none}}
 @media(max-width:600px){.os-globe{box-shadow:inset -20px -18px 26px #00133d99,inset 9px 7px 17px #d4ffffaa,0 0 0 5px #b7f4ff55,0 12px 25px #003d8a66,0 0 34px #14bfff99}.os-card{box-shadow:0 5px 0 #9ec8ef,0 10px 16px #234d8640,inset 0 2px 4px #fff}.os-illustration{transform:translateZ(20px)}}
 
+
+/* One-page presentation mode: suppress legacy sections and auth form below the new home screen */
+html,body{min-height:100%;overflow-x:hidden}
+body>main{display:block!important}
+body>main>section:not(#dashboard),
+body>main>.proof-strip,
+body>main>div:not(#dashboard),
+body>footer,
+body>main>section#join,
+body>main>section#about,
+body>main>section#skills,
+body>main>section#work,
+body>main>section#creator{display:none!important;visibility:hidden!important;height:0!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important}
+body>main>#dashboard{display:block!important;visibility:visible!important;height:auto!important;min-height:100vh!important;overflow:visible!important}
+body>main>#dashboard .os-page{display:block!important;visibility:visible!important}
+body>main>#dashboard .os-bottom-nav{display:grid!important}
+body>main>#dashboard .os-join{display:flex!important}
+body>main>#dashboard .os-account{display:none!important}
+
 </style>
 </head>
 <body>
