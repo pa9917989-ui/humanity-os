@@ -159,6 +159,28 @@ body>main>#dashboard .os-bottom-nav{display:grid!important}
 body>main>#dashboard .os-join{display:flex!important}
 body>main>#dashboard .os-account{display:none!important}
 
+
+/* Mobile layout correction: keep fixed navigation attached to the viewport */
+.os-page{perspective:none!important;transform:none!important;filter:none!important;overflow:visible!important}
+.os-page .os-bottom-nav{position:fixed!important;left:0!important;right:0!important;bottom:0!important;z-index:999!important}
+.os-page{padding-bottom:calc(82px + env(safe-area-inset-bottom))!important}
+.os-actions{align-items:stretch!important;gap:14px!important}
+.os-card{min-height:190px!important;padding:16px 14px!important;display:block!important;position:relative!important}
+.os-card .os-card-icon{position:relative!important;margin:0 0 10px 0!important;width:42px!important;height:42px!important}
+.os-card h3{position:relative!important;display:block!important;width:58%!important;max-width:58%!important;margin:0!important;font-size:clamp(17px,4.3vw,22px)!important;line-height:1.12!important;overflow-wrap:normal!important}
+.os-card p{position:relative!important;display:block!important;width:57%!important;max-width:57%!important;margin:6px 0 0!important;font-size:clamp(12px,3.2vw,15px)!important;line-height:1.28!important}
+.os-illustration{position:absolute!important;right:10px!important;top:50%!important;bottom:auto!important;transform:translateY(-38%) translateZ(18px)!important;width:39%!important;text-align:center!important;font-size:clamp(48px,12vw,76px)!important;line-height:1!important;z-index:1!important}
+.os-card-arrow{right:10px!important;bottom:10px!important;width:36px!important;height:36px!important}
+.os-join{min-height:150px!important;margin-bottom:18px!important;overflow:hidden!important}
+.os-join>div{max-width:100%!important}
+.os-bottom-nav{min-height:78px!important;padding-bottom:max(7px,env(safe-area-inset-bottom))!important}
+@media(max-width:600px){
+ .os-page{padding-bottom:calc(90px + env(safe-area-inset-bottom))!important}
+ .os-card{min-height:184px!important}
+ .os-stats{margin-top:16px!important}
+ .os-opportunities{margin-bottom:18px!important}
+}
+
 </style>
 </head>
 <body>
