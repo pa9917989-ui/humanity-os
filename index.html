@@ -302,6 +302,8 @@ body.logged-in{background:#050b20;color:#f5f7ff}
 <button class="btn secondary" id="login-btn" type="button">Sign In</button>
 <button class="btn secondary" id="logout-btn" type="button">Sign Out</button>
 <button class="btn secondary" id="resend-btn" type="button">Resend Confirmation Email</button>
+<button class="btn secondary" id="forgot-btn" type="button">Forgot Password?</button>
+<button class="btn primary" id="save-password-btn" type="button" style="display:none">Set New Password</button>
 </div>
 <p id="auth-message" role="status" aria-live="polite">Enter your email and password to create an account or sign in.</p>
 <p class="muted" style="font-size:12px;margin-top:12px">If email confirmation is enabled, open the confirmation link sent to your inbox before signing in. Never share your password.</p>
@@ -335,8 +337,10 @@ document.getElementById("login-btn").onclick=async()=>{const v=valid();if(!v)ret
 const logout=async()=>{say("Signing out...");const {error}=await db.auth.signOut();if(error)say(error.message);else{say("You have signed out.");showLanding();document.getElementById("join").scrollIntoView({behavior:"smooth"});}};
 document.getElementById("logout-btn").onclick=logout;
 document.getElementById("resend-btn").onclick=async()=>{const mail=email.value.trim();if(!mail){say("Enter your email address first.");return;}say("Sending a new confirmation email...");const {data,error}=await db.auth.resend({type:"signup",email:mail});if(error)say(error.message);else say("Confirmation email request sent. Check Inbox, Spam and Promotions.");};
+document.getElementById("forgot-btn").onclick=async()=>{const mail=email.value.trim();if(!mail){say("Enter your account email address first.");email.focus();return;}say("Sending password reset email...");const {error}=await db.auth.resetPasswordForEmail(mail,{redirectTo:window.location.origin+window.location.pathname});if(error)say(error.message);else say("Password reset email sent. Open the link in your inbox, then return here to set a new password.");};
+document.getElementById("save-password-btn").onclick=async()=>{const password=pass.value;if(password.length<6){say("Enter a new password with at least 6 characters in the Password field.");pass.focus();return;}say("Updating your password...");const {data,error}=await db.auth.updateUser({password});if(error)say(error.message);else{say("Your password has been updated. You are signed in.");document.getElementById("save-password-btn").style.display="none";showDashboard(data.user);}};
 document.getElementById("dash-logout").onclick=logout;
-db.auth.onAuthStateChange((event,session)=>{if(session?.user)showDashboard(session.user);else if(event==="SIGNED_OUT")showLanding();});
+db.auth.onAuthStateChange((event,session)=>{if(event==="PASSWORD_RECOVERY"){say("Recovery link verified. Enter your new password above, then tap Set New Password.");document.getElementById("save-password-btn").style.display="inline-flex";document.getElementById("join").scrollIntoView({behavior:"smooth"});}if(session?.user&&event!=="PASSWORD_RECOVERY")showDashboard(session.user);else if(event==="SIGNED_OUT")showLanding();});
 db.auth.getSession().then(({data,error})=>{if(error)say(error.message);else if(data.session)showDashboard(data.session.user);});
 })();
 </script>
