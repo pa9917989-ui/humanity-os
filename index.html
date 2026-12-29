@@ -12,9 +12,12 @@ html{scroll-behavior:smooth}
 body{font-family:Arial,Helvetica,sans-serif;background:#eaf3ff;color:#071d4b;line-height:1.35}
 body>header{display:none!important}
 body{background:#eaf3ff;color:#071d4b}
-body>main>section:not(#dashboard):not(#join),body>.proof-strip,body>footer{display:none!important}
-#dashboard{display:block;max-width:100%;margin:0;padding:0 0 84px}
-body.logged-in>main>section#join{display:none!important}
+main> :not(#dashboard){display:none!important}
+main>#dashboard{display:block!important;max-width:100%;margin:0;padding:0 0 96px}
+body>main{display:block!important;min-height:100vh}
+body>main>#dashboard .os-page{display:block!important}
+body>main>#dashboard .os-bottom-nav{display:grid!important}
+body>main>#dashboard .os-account{display:none!important}
 .os-page{max-width:1500px;margin:auto;overflow:hidden;background:linear-gradient(180deg,#d9f2ff 0%,#eaf2ff 38%,#e9f0ff 100%);min-height:100vh}
 .os-header{height:86px;padding:13px 4%;display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(100deg,#e5f8ff,#d6eaff 65%,#e9e0ff)}
 .os-brand{display:flex;align-items:center;gap:12px;min-width:0}
