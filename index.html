@@ -301,6 +301,7 @@ body.logged-in{background:#050b20;color:#f5f7ff}
 <button class="btn primary" id="signup-btn" type="button">Create Account</button>
 <button class="btn secondary" id="login-btn" type="button">Sign In</button>
 <button class="btn secondary" id="logout-btn" type="button">Sign Out</button>
+<button class="btn secondary" id="resend-btn" type="button">Resend Confirmation Email</button>
 </div>
 <p id="auth-message" role="status" aria-live="polite">Enter your email and password to create an account or sign in.</p>
 <p class="muted" style="font-size:12px;margin-top:12px">If email confirmation is enabled, open the confirmation link sent to your inbox before signing in. Never share your password.</p>
@@ -333,6 +334,7 @@ document.getElementById("signup-btn").onclick=async()=>{const v=valid();if(!v)re
 document.getElementById("login-btn").onclick=async()=>{const v=valid();if(!v)return;say("Signing in...");const {data,error}=await db.auth.signInWithPassword(v);if(error)say(error.message);else{say("You are signed in successfully. Welcome!");showDashboard(data.user);}};
 const logout=async()=>{say("Signing out...");const {error}=await db.auth.signOut();if(error)say(error.message);else{say("You have signed out.");showLanding();document.getElementById("join").scrollIntoView({behavior:"smooth"});}};
 document.getElementById("logout-btn").onclick=logout;
+document.getElementById("resend-btn").onclick=async()=>{const mail=email.value.trim();if(!mail){say("Enter your email address first.");return;}say("Sending a new confirmation email...");const {data,error}=await db.auth.resend({type:"signup",email:mail});if(error)say(error.message);else say("Confirmation email request sent. Check Inbox, Spam and Promotions.");};
 document.getElementById("dash-logout").onclick=logout;
 db.auth.onAuthStateChange((event,session)=>{if(session?.user)showDashboard(session.user);else if(event==="SIGNED_OUT")showLanding();});
 db.auth.getSession().then(({data,error})=>{if(error)say(error.message);else if(data.session)showDashboard(data.session.user);});
