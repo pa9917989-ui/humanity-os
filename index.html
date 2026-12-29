@@ -181,6 +181,29 @@ body>main>#dashboard .os-account{display:none!important}
  .os-opportunities{margin-bottom:18px!important}
 }
 
+
+/* Mobile layout correction: keep fixed navigation attached to the screen, not the 3D page */
+.os-page{perspective:none!important;overflow:visible!important}
+.os-page .os-card{perspective:700px}
+.os-bottom-nav{position:fixed!important;left:0!important;right:0!important;bottom:0!important;z-index:999!important}
+main>#dashboard{padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
+.os-page{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+@media(max-width:600px){
+  .os-page{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+  .os-actions{gap:12px}
+  .os-card{min-height:158px!important;padding:12px 10px!important;justify-content:flex-start!important}
+  .os-card .os-card-icon{width:35px!important;height:35px!important;font-size:19px!important;margin-bottom:8px!important;flex:0 0 auto}
+  .os-card h3{font-size:clamp(15px,4.2vw,18px)!important;line-height:1.08!important;max-width:100%!important;white-space:normal!important;position:relative;z-index:3}
+  .os-card p{font-size:11px!important;line-height:1.2!important;max-width:57%!important;position:relative;z-index:3}
+  .os-illustration{font-size:49px!important;right:8px!important;bottom:19px!important;opacity:.94;z-index:1}
+  .os-card-arrow{width:30px!important;height:30px!important;font-size:19px!important;right:7px!important;bottom:7px!important}
+  .os-card:after{width:0!important;height:0!important}
+  .os-join{min-height:120px!important;margin-bottom:12px!important;gap:7px!important}
+  .os-join h2{font-size:17px!important}
+  .os-join a{font-size:9px!important;white-space:nowrap;padding:8px 9px!important}
+  .os-bottom-nav{min-height:82px!important;padding-bottom:max(8px,env(safe-area-inset-bottom))!important}
+}
+
 </style>
 </head>
 <body>
